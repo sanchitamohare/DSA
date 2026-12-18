@@ -1,0 +1,32 @@
+  #include<iostream>
+using namespace std;
+class Node{
+    public:
+    int data;
+    Node* left;
+    Node* right;
+    int height;
+    Node(int value) {
+        data=value;
+        left=nullptr;
+        right=nullptr;
+        height=2;
+    }
+};
+int main(){
+    Node* root = new Node(50);
+     root->left = new Node(30);
+    root->right = new Node(70);
+
+    root->left->left=new Node(20);
+    root->left->right=new Node(40);
+
+    cout<< "Node Data:" << root->data<<endl;
+    cout<<"Left Child:" << root->left->data<<endl;
+    cout<<"Right Child:" << root->right->data<<endl;
+    
+     cout<<"Left Root Left Child:" << root->left->left->data<<endl;
+     cout<<"Left Root Right Child:" << root->left->right->data<<endl;
+    cout<<"Height:" << root->height<<endl;
+return 0;
+}
