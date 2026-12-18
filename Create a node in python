@@ -1,0 +1,11 @@
+class Node:
+      def __init__(self, data):
+             self.data = data
+             self.left = None
+             self.right = None
+             self.height = 1
+newNode = Node(50)
+print("Node Data:", newNode.data)
+print("Left Child:", newNode.left)
+print("Right Child:", newNode.right)
+print("Node Height:", newNode.height)
